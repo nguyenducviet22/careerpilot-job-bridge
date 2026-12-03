@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "careerpilot-job-bridge",
+  "kind": "plugin",
+  "templateKind": "host",
+  "template": {
+    "source": "@local/dsh-harness-creator",
+    "version": "0.2.0"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "2b47055cd22f648152a4a0d646a61370d1460fc83157295b5b64482d9feec9fe"
+    },
+    {
+      "path": "acceptance.json",
+      "sha256": "5d89ecbb2b46ece40c8ee3a89d2436a5073e92384920ccf79c919510afa17caa"
+    },
+    {
+      "path": "cordis.patch.yml",
+      "sha256": "58ecdf3feb688f154daf5bcedd546e8801efd8477656427c82a8349bb027942c"
+    },
+    {
+      "path": "docs/CONTRACT.md",
+      "sha256": "905a585ff3f1bd49f3dba0af51798cb10c57844c5559c379f9960115296fc662"
+    },
+    {
+      "path": "docs/DETAIL.md",
+      "sha256": "889f50c2a4718d642fe5fc2ad02a163db30b4bdf2c038b7ec86aa553b50fb95d"
+    },
+    {
+      "path": "docs/permissions.md",
+      "sha256": "702175807d456f2a0ec0458d3ca726faca6051a5191f51f6f6a357d7fb850ccf"
+    },
+    {
+      "path": "icon.svg",
+      "sha256": "702442af360e17aeba4666a32df4dd22494bf5fdfc9d50c89c8998e156af42fb"
+    },
+    {
+      "path": "index.js",
+      "sha256": "2718fb7ca64a784503e4e5af54ef0f2e255cef4a34f2bee88a4a2e128a6f7079"
+    },
+    {
+      "path": "locale/en.json",
+      "sha256": "b1deb93cd5f3cd39d20db0d002982ccbf5a83958fed4c9a6b5f177f77c035e05"
+    },
+    {
+      "path": "locale/vi.json",
+      "sha256": "60861a7c7e578d34f1e670b45dcb26fd2469ee6f5f1a90e435ab4594ba7b2366"
+    },
+    {
+      "path": "package.json",
+      "sha256": "271d176d4c650dfcfc311f56d7baa93eddb3894512995488aafd9549dab233aa"
+    },
+    {
+      "path": "skills/cp-job-pipeline/SKILL.md",
+      "sha256": "74cc7c961a612897c17a14b297199f9ffe428694fb61f8785405108ceb91c361"
+    },
+    {
+      "path": "src/job-schema.js",
+      "sha256": "d0f1bef42c107f3dc4d8fcd7982835c7f858b26bb13d5b89dfd5237c7a31b931"
+    },
+    {
+      "path": "src/skills.js",
+      "sha256": "0e1285c510e8cc9f9a032802e58109935da09a6e5ca2549fb71783ad237b89e2"
+    },
+    {
+      "path": "src/store.js",
+      "sha256": "ce41b1f8dafc0874b882d4b9bae495b850c94243f8d2ed12a3e77bfb8649bd07"
+    },
+    {
+      "path": "src/tool.js",
+      "sha256": "fc39f45c144153748c43648a93fd0b3b32176f96eb8062efa8cac6e9b87ec3ac"
+    },
+    {
+      "path": "tests/job-bridge.test.mjs",
+      "sha256": "712ac0b560ba2c40329b7c045bfb3f0786be987999b90a1b7735fd3c8d3cef42"
+    }
+  ]
+}

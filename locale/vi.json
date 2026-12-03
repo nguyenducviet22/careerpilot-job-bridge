@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "CareerPilot Job Bridge",
+    "description": "Lưu tin tuyển dụng từ match_jobs hoặc JD dán tay vào careerpilot/jobs/<id>/job.json để careerpilot-cv tạo CV PDF.",
+    "detail": "docs/DETAIL.md"
+  }
+}

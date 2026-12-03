@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "scopeConfirmed": true,
+  "criteria": [
+    {
+      "id": "work-outcome",
+      "required": true,
+      "status": "passed",
+      "evidence": "tests/job-bridge.test.mjs: job_save writes careerpilot/jobs/<id>/job.json matching careerpilot-cv Job schema; job_list and job_get retrieve saved jobs."
+    },
+    {
+      "id": "runtime-integration",
+      "required": true,
+      "status": "unverified",
+      "evidence": "Not yet installed in a live DSH host session; schema conformance and apply(ctx) registration verified in tests/job-bridge.test.mjs."
+    },
+    {
+      "id": "failure-behaviour",
+      "required": true,
+      "status": "passed",
+      "evidence": "tests/job-bridge.test.mjs: invalid jobId (e.g. ../escape), invalid matchScore, and missing jobs return explicit errors or found: false."
+    },
+    {
+      "id": "safety-scoped-writes",
+      "required": true,
+      "status": "passed",
+      "evidence": "All paths go through store.abs() with careerpilot/ prefix check and atomic temp+rename writes; assertJobId rejects path traversal."
+    }
+  ]
+}

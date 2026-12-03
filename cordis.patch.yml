@@ -1,0 +1,5 @@
+- insert:
+    - id: careerpilot-job-bridge
+      name: '@local/careerpilot-job-bridge'
+      config:
+        workspaceRoot: null

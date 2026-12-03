@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "CareerPilot Job Bridge",
+    "description": "Saves job postings from match_jobs or pasted JDs into careerpilot/jobs/<id>/job.json so careerpilot-cv can tailor a LaTeX PDF CV.",
+    "detail": "docs/DETAIL.md"
+  }
+}
